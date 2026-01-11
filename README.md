@@ -1,6 +1,7 @@
 # TP 23 : Migration de Eureka vers Consul
 
-<img width="2688" height="1284" alt="tp 23 11" src="https://github.com/user-attachments/assets/7e323200-7103-4daa-af14-544043d42cb5" />
+
+<img width="2656" height="1267" alt="tp 233" src="https://github.com/user-attachments/assets/a7a9e58b-bd76-4d3a-b4a2-b2f0bc136f57" />
 
 
 
